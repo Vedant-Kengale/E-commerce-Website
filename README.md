@@ -30,9 +30,9 @@ The project uses separate frontend and backend components.
 
 | Component | Technology |
 |---|---|
-| Frontend | Add your frontend technologies |
-| Backend | Add your backend technologies |
-| Database | Add your database |
+| Frontend | React.js, Vite, Bootstrap, Axios, SpringBoot, Bootstrap |
+| Backend | SpringBoot, Rest API |
+| Database | MySQL |
 | Development Tools | Visual Studio Code, Git, GitHub |
 
 ## 📂 Project Structure
