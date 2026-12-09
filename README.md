@@ -40,14 +40,26 @@ The project uses separate frontend and backend components.
 ```text
 E-commerce-Website/
 │
-├── backend/
-│   └── Backend application files
+├── backend/                     # Spring Boot Backend Application
+│   ├── src/                     # Main source code (Java)
+│   │   ├── main/
+│   │   │   ├── java/            # Controllers, Services, Repositories, Models
+│   │   │   └── resources/       # application.properties, static files
+│   ├── pom.xml                  # Maven dependency management
+│   ├── mvnw & mvnw.cmd          # Maven Wrapper for consistent builds
+│   └── HELP.md                  # Spring Boot generated help documentation
 │
-├── frontend/
-│   └── Frontend application files
+├── frontend/                    # React.js Frontend Application
+│   ├── src/                     # Main source code (React components, Axios calls)
+│   ├── public/                  # Static assets (images, icons, index.html fallback)
+│   ├── index.html               # Root HTML template for Vite
+│   ├── package.json             # NPM dependencies and scripts
+│   ├── package-lock.json        # Locked dependency versions
+│   ├── vite.config.js           # Vite build tool configuration
+│   └── README.md                # Frontend-specific setup instructions
 │
-├── README.md
-└── .gitignore
+├── README.md                    # Main project documentation and setup guide
+└── .gitignore                   # Git ignore rules (node_modules, target, .env, etc.)
 ```
 
 ## ⚙️ Getting Started
